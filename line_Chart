@@ -1,0 +1,22 @@
+# Create dataset
+Month <- c("Jan", "Feb", "Mar", "Apr", "May", "Jun")
+Sales <- c(100, 150, 120, 180, 200, 250)
+
+data <- data.frame(Month, Sales)
+
+# Display dataset
+print(data)
+
+# Draw line chart
+plot(data$Sales,
+     type = "o",
+     col = "blue",
+     main = "Monthly Sales Analysis",
+     xlab = "Month",
+     ylab = "Sales",
+     xaxt = "n")
+
+axis(1, at = 1:6, labels = data$Month)
+
+# Add grid
+grid()
