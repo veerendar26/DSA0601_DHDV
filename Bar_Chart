@@ -1,0 +1,19 @@
+# Create dataset
+Product <- c("A", "B", "C", "D", "E")
+Sales <- c(100, 150, 120, 200, 180)
+
+data <- data.frame(Product, Sales)
+
+# Display dataset
+print(data)
+
+# Draw bar chart
+barplot(data$Sales,
+        names.arg = data$Product,
+        col = "skyblue",
+        main = "Product Sales Analysis",
+        xlab = "Products",
+        ylab = "Sales")
+
+# Add grid
+grid()
